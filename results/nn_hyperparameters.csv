@@ -1,0 +1,8 @@
+,MLP,LSTM
+Arsitektur,"Dense(32,relu)-Dense(16,relu)-Dense(1)",LSTM(32)-Dense(1)
+Window,13,13
+Optimizer,"Adam, lr=0.001","Adam, lr=0.001"
+Loss,MSE,MSE
+Batch,16,16
+Epoch maks / patience,"500 / 30 (early stopping, restore best)","500 / 30 (early stopping, restore best)"
+Epoch berhenti (3 seed),"[86, 208, 161]","[62, 56, 58]"
