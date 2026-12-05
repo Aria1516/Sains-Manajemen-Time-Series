@@ -1,0 +1,5 @@
+,alpha,SSE latih,beta,gamma
+SES,0.999,13617.96,,
+Holt (trend-adjusted),0.0038,13593.12,0.2625,
+Holt-Winters aditif,0.4318,1443.77,0.001,0.3065
+Holt-Winters multiplikatif,0.4591,1427.48,0.001,0.3228
